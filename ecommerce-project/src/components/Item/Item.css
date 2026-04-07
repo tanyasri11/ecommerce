@@ -1,0 +1,60 @@
+/* CARD */
+.item {
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: #fff;
+}
+
+/* IMAGE */
+.item img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+}
+
+/* TEXT */
+.item p {
+  margin: 8px 10px;
+  font-size: 14px;
+}
+
+/* PRICE */
+.item-prices {
+  display: flex;
+  gap: 10px;
+  padding: 0 10px 12px;
+}
+
+.item-price-new {
+  color: #374151;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.item-price-old {
+  color: #8c8c8c;
+  font-size: 14px;
+  text-decoration: line-through;
+}
+
+/* HOVER */
+.item:hover {
+  transform: scale(1.03);
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+  .item img {
+    height: 500px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .item img {
+    height: 480px;
+  }
+}

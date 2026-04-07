@@ -1,0 +1,141 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin-top:100px;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* LOGO */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo p {
+  color: #383838;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+  color: #383838;
+  font-size: 20px;
+  padding: 0;
+}
+
+.footer-links li {
+  cursor: pointer;
+}
+
+/* SOCIAL ICONS */
+.footer-social-icon {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-icon-container {
+  padding: 10px;
+  padding-bottom: 6px;
+  background: #fbfbfb;
+  border: 1px solid #ebebeb;
+  border-radius: 8px;
+}
+
+/* COPYRIGHT */
+.footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+  font-size: 18px;
+}
+
+.footer-copyright hr {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  height: 2px;
+  background: #c7c7c7;
+}
+
+/* ================== RESPONSIVE ================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .footer {
+    gap: 40px;
+  }
+
+  .footer-logo p {
+    font-size: 32px;
+  }
+
+  .footer-links {
+    gap: 25px;
+    font-size: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer-social-icon {
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .footer {
+    gap: 30px;
+  }
+
+  .footer-logo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-logo p {
+    font-size: 28px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+  }
+
+  .footer-social-icon {
+    gap: 15px;
+  }
+
+  .footer-icon-container img {
+    height: 24px;
+  }
+
+  .footer-copyright {
+    font-size: 14px;
+    gap: 15px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 320px) {
+  .footer-logo p {
+    font-size: 20px;
+  }
+
+  .footer-links {
+    font-size: 12px;
+  }
+}

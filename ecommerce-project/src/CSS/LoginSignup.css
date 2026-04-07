@@ -1,0 +1,134 @@
+/* MAIN BACKGROUND */
+.loginsignup {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #a7f6d4, #e1ffea22 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* CONTAINER */
+.loginsignup-container {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 40px 30px;
+  border: 1px solid black;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* HEADING */
+.loginsignup-container h1 {
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* INPUT FIELDS */
+.loginsignup-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.loginsignup-fields input {
+  height: 45px;
+  width: 100%;
+  padding: 0 15px;
+  border: 1px solid #c9c9c9;
+  outline: none;
+  color: #5c5c5c;
+  font-size: 16px;
+  border-radius: 6px;
+}
+
+/* BUTTON */
+.loginsignup-container button {
+  width: 100%;
+  height: 45px;
+  color: white;
+  background: #ff4141;
+  margin-top: 25px;
+  border: none;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* LOGIN TEXT */
+.loginsignup-login {
+  margin-top: 15px;
+  color: #5c5c5c;
+  font-size: 15px;
+  text-align: center;
+}
+
+.loginsignup-login span {
+  color: #ff4141;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+
+.success-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.success-screen h1 {
+  color: #28a745;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* ========================= */
+/* 📱 TABLET */
+/* ========================= */
+@media (max-width: 768px) {
+  .loginsignup-container {
+    padding: 30px 20px;
+  }
+
+  .loginsignup-container h1 {
+    font-size: 24px;
+  }
+}
+
+/* ========================= */
+/* 📱 MOBILE */
+/* ========================= */
+@media (max-width: 480px) {
+  .loginsignup-container {
+    padding: 25px 15px;
+  }
+
+  .loginsignup-container h1 {
+    font-size: 20px;
+  }
+
+  .loginsignup-fields input {
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .loginsignup-container button {
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .loginsignup-login {
+    font-size: 13px;
+  }
+
+  .loginsignup-agree {
+    font-size: 12px;
+  }
+}
